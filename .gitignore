@@ -1,0 +1,24 @@
+# Source spreadsheet — not published in the repo. Keep it locally to rebuild.
+data dashboard swasta.xlsx
+
+# Build artifact — the cleaned data is embedded directly in index.html,
+# so dataset.json is regenerable and not tracked. Run `python build_data.py` to recreate.
+dataset.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*~
+*.tmp
